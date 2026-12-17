@@ -1,0 +1,116 @@
+﻿python.exe : C:\Users\<user>\anaconda3\Lib\site-packages\pandas\core\computation\expressions.py:23: UserWarning: Panda
+s requires version '2.10.2' or newer of 'numexpr' (version '2.8.7' currently installed).
+At line:1 char:367
++ ... _方法3_合併融合"; & C:\Users\<user>\anaconda3\python.exe -I v28_train.py * ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\wloves...tly installed).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  from pandas.core.computation.check import NUMEXPR_INSTALLED
+C:\Users\<user>\anaconda3\Lib\site-packages\pandas\core\arrays\masked.py:56: UserWarning: Pandas requires version '1.4
+.2' or newer of 'bottleneck' (version '1.3.7' currently installed).
+  from pandas.core import (
+[     2s] {"n_comp": 26617, "comp_pos": 444, "n_ext": 29254, "n_test_color": 16390, "z_p1_p50_p99": {"comp": [-9.83, 0.0, 2.15], "ext": [-5.66, 0.0, 3.49], "test_color": [-6.82, 0.0, 2.15]}, "folds": {}}
+C:\Users\<user>\anaconda3\Lib\site-packages\torch\optim\lr_scheduler.py:224: UserWarning: Detected call of `lr_schedul
+er.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimize
+r.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the lear
+ning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[    15s] seed 0 epoch 0 loss 0.4846
+[    27s] seed 0 epoch 1 loss 0.2923
+[    39s] seed 0 epoch 2 loss 0.3345
+[    51s] seed 0 epoch 3 loss 0.2395
+[    63s] seed 0 epoch 4 loss 0.4019
+[    75s] seed 0 epoch 5 loss 0.3089
+[    87s] seed 0 epoch 6 loss 0.2719
+[    99s] seed 0 epoch 7 loss 0.2865
+[   111s] seed 0 epoch 8 loss 0.2295
+[   123s] seed 0 epoch 9 loss 0.3058
+[   135s] seed 0 epoch 10 loss 0.3917
+[   147s] seed 0 epoch 11 loss 0.1867
+[   150s] fold 0: {"n_val": 4538, "pos_val": 216, "AUC": 0.6534, "AP": 0.067}
+C:\Users\<user>\anaconda3\Lib\site-packages\torch\optim\lr_scheduler.py:224: UserWarning: Detected call of `lr_schedul
+er.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimize
+r.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the lear
+ning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[   162s] seed 0 epoch 0 loss 0.5313
+[   174s] seed 0 epoch 1 loss 0.2976
+[   186s] seed 0 epoch 2 loss 0.3538
+[   198s] seed 0 epoch 3 loss 0.3214
+[   210s] seed 0 epoch 4 loss 0.3242
+[   222s] seed 0 epoch 5 loss 0.2780
+[   234s] seed 0 epoch 6 loss 0.2637
+[   247s] seed 0 epoch 7 loss 0.2588
+[   259s] seed 0 epoch 8 loss 0.2455
+[   271s] seed 0 epoch 9 loss 0.3290
+[   283s] seed 0 epoch 10 loss 0.4517
+[   295s] seed 0 epoch 11 loss 0.2185
+[   296s] fold 1: {"n_val": 2839, "pos_val": 7, "AUC": 1.0, "AP": 1.0}
+C:\Users\<user>\anaconda3\Lib\site-packages\torch\optim\lr_scheduler.py:224: UserWarning: Detected call of `lr_schedul
+er.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimize
+r.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the lear
+ning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[   309s] seed 0 epoch 0 loss 0.5256
+[   321s] seed 0 epoch 1 loss 0.3040
+[   333s] seed 0 epoch 2 loss 0.3884
+[   345s] seed 0 epoch 3 loss 0.2656
+[   357s] seed 0 epoch 4 loss 0.3017
+[   369s] seed 0 epoch 5 loss 0.2625
+[   381s] seed 0 epoch 6 loss 0.2875
+[   393s] seed 0 epoch 7 loss 0.2729
+[   405s] seed 0 epoch 8 loss 0.2378
+[   417s] seed 0 epoch 9 loss 0.2717
+[   429s] seed 0 epoch 10 loss 0.3500
+[   441s] seed 0 epoch 11 loss 0.1732
+[   452s] fold 2: {"n_val": 17956, "pos_val": 190, "AUC": 0.9998, "AP": 0.984}
+C:\Users\<user>\anaconda3\Lib\site-packages\torch\optim\lr_scheduler.py:224: UserWarning: Detected call of `lr_schedul
+er.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimize
+r.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the lear
+ning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[   464s] seed 0 epoch 0 loss 0.5678
+[   476s] seed 0 epoch 1 loss 0.2773
+[   488s] seed 0 epoch 2 loss 0.3547
+[   500s] seed 0 epoch 3 loss 0.3084
+[   512s] seed 0 epoch 4 loss 0.3252
+[   524s] seed 0 epoch 5 loss 0.2999
+[   536s] seed 0 epoch 6 loss 0.2833
+[   548s] seed 0 epoch 7 loss 0.2788
+[   560s] seed 0 epoch 8 loss 0.2858
+[   572s] seed 0 epoch 9 loss 0.3875
+[   584s] seed 0 epoch 10 loss 0.4780
+[   596s] seed 0 epoch 11 loss 0.2258
+[   597s] fold 3: {"n_val": 1284, "pos_val": 31, "AUC": 0.9971, "AP": 0.7963}
+[   597s] OOF {"M1_recolor": {"AUC": 0.846, "AP": 0.4569, "AP_G01": 1.0, "AP_G02": 0.9784, "AP_G03": 0.9927, "AP_G04": 0.0865}, "M2_gray": {"AUC": 0.8521, "AP": 0.5091, "AP_G01": 1.0, "AP_G02": 0.9979, "AP_G03": 1.0, "AP_G04": 0.081}, "M3_rankavg": {"AUC": 0.8545, "AP": 0.4981, "AP_G01": 1.0, "AP_G02": 0.9945, "AP_G03": 1.0, "AP_G04": 0.0831}}
+C:\Users\<user>\anaconda3\Lib\site-packages\torch\optim\lr_scheduler.py:224: UserWarning: Detected call of `lr_schedul
+er.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimize
+r.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the lear
+ning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[   610s] seed 0 epoch 0 loss 0.5065
+[   622s] seed 0 epoch 1 loss 0.2711
+[   634s] seed 0 epoch 2 loss 0.3651
+[   646s] seed 0 epoch 3 loss 0.2771
+[   658s] seed 0 epoch 4 loss 0.3354
+[   670s] seed 0 epoch 5 loss 0.2779
+[   682s] seed 0 epoch 6 loss 0.2529
+[   694s] seed 0 epoch 7 loss 0.2741
+[   706s] seed 0 epoch 8 loss 0.2522
+[   718s] seed 0 epoch 9 loss 0.3337
+[   730s] seed 0 epoch 10 loss 0.3680
+[   742s] seed 0 epoch 11 loss 0.1784
+[   764s] seed 1 epoch 0 loss 0.5380
+[   776s] seed 1 epoch 1 loss 0.3551
+[   788s] seed 1 epoch 2 loss 0.3246
+[   800s] seed 1 epoch 3 loss 0.3468
+[   812s] seed 1 epoch 4 loss 0.2928
+[   824s] seed 1 epoch 5 loss 0.2434
+[   836s] seed 1 epoch 6 loss 0.3518
+[   848s] seed 1 epoch 7 loss 0.3956
+[   861s] seed 1 epoch 8 loss 0.2696
+[   873s] seed 1 epoch 9 loss 0.3029
+[   885s] seed 1 epoch 10 loss 0.2945
+[   897s] seed 1 epoch 11 loss 0.2444
+[   907s] {"n_comp": 26617, "comp_pos": 444, "n_ext": 29254, "n_test_color": 16390, "z_p1_p50_p99": {"comp": [-9.83, 0.0, 2.15], "ext": [-5.66, 0.0, 3.49], "test_color": [-6.82, 0.0, 2.15]}, "folds": {"0": {"n_val": 4538, "pos_val": 216, "AUC": 0.6534, "AP": 0.067}, "1": {"n_val": 2839, "pos_val": 7, "AUC": 1.0, "AP": 1.0}, "2": {"n_val": 17956, "pos_val": 190, "AUC": 0.9998, "AP": 0.984}, "3": {"n_val": 1284, "pos_val": 31, "AUC": 0.9971, "AP": 0.7963}}, "oof": {"M1_recolor": {"AUC": 0.846, "AP": 0.4569, "AP_G01": 1.0, "AP_G02": 0.9784, "AP_G03": 0.9927, "AP_G04": 0.0865}, "M2_gray": {"AUC": 0.8521, "AP": 0.5091, "AP_G01": 1.0, "AP_G02": 0.9979, "AP_G03": 1.0, "AP_G04": 0.081}, "M3_rankavg": {"AUC": 0.8545, "AP": 0.4981, "AP_G01": 1.0, "AP_G02": 0.9945, "AP_G03": 1.0, "AP_G04": 0.0831}}, "test": {"finite": true, "std": 1.8709, "seed_corr": 0.9119, "spearman_M2_vs_M1": 0.801, "spearman_M1_vs_v18a": 0.4289, "top1230_overlap_M1_with_v18a": 730, "spearman_M2_vs_v18a": 0.4246, "top1230_overlap_M2_with_v18a": 708, "spearman_M3_vs_v18a": 0.4434, "top1230_overlap_M3_with_v18a": 742}, "sanity_pass": true, "seconds": 906.5}

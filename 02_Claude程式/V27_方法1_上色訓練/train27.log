@@ -1,0 +1,96 @@
+﻿python.exe : C:\Users\<user>\anaconda3\Lib\site-packages\pandas\core\computation\expressions.py:23: UserWarning: Panda
+s requires version '2.10.2' or newer of 'numexpr' (version '2.8.7' currently installed).
+At line:1 char:390
++ ... UTF8 = "1"; & C:\Users\<user>\anaconda3\python.exe -I -u v27_train.p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\wloves...tly installed).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  from pandas.core.computation.check import NUMEXPR_INSTALLED
+C:\Users\<user>\anaconda3\Lib\site-packages\pandas\core\arrays\masked.py:56: UserWarning: Pandas requires version '1.4
+.2' or newer of 'bottleneck' (version '1.3.7' currently installed).
+  from pandas.core import (
+[     2s] {"n_comp": 26617, "comp_pos": 444, "n_ext": 29254, "z_comp_p1_p99": [-9.83, 2.15], "z_ext_p1_p99": [-5.66, 3.49], "folds": {}}
+[    16s] seed 0 epoch 0 loss 0.4798
+[    28s] seed 0 epoch 1 loss 0.2663
+[    41s] seed 0 epoch 2 loss 0.4153
+[    54s] seed 0 epoch 3 loss 0.3205
+[    67s] seed 0 epoch 4 loss 0.2916
+[    80s] seed 0 epoch 5 loss 0.3235
+[    93s] seed 0 epoch 6 loss 0.3076
+[   106s] seed 0 epoch 7 loss 0.3839
+[   119s] seed 0 epoch 8 loss 0.3671
+[   132s] seed 0 epoch 9 loss 0.3142
+[   145s] seed 0 epoch 10 loss 0.3993
+[   158s] seed 0 epoch 11 loss 0.2413
+[   161s] fold 0: {"n_val": 4538, "pos_val": 216, "AUC": 0.698, "AP": 0.0704}
+[   174s] seed 0 epoch 0 loss 0.4980
+[   188s] seed 0 epoch 1 loss 0.2707
+[   201s] seed 0 epoch 2 loss 0.4263
+[   214s] seed 0 epoch 3 loss 0.3298
+[   227s] seed 0 epoch 4 loss 0.2794
+[   240s] seed 0 epoch 5 loss 0.3367
+[   253s] seed 0 epoch 6 loss 0.2639
+[   265s] seed 0 epoch 7 loss 0.3133
+[   277s] seed 0 epoch 8 loss 0.2656
+[   289s] seed 0 epoch 9 loss 0.2995
+[   302s] seed 0 epoch 10 loss 0.4146
+[   316s] seed 0 epoch 11 loss 0.2663
+[   317s] fold 1: {"n_val": 2839, "pos_val": 7, "AUC": 1.0, "AP": 1.0}
+[   331s] seed 0 epoch 0 loss 0.5898
+[   344s] seed 0 epoch 1 loss 0.2666
+[   357s] seed 0 epoch 2 loss 0.3855
+[   370s] seed 0 epoch 3 loss 0.3714
+[   383s] seed 0 epoch 4 loss 0.2747
+[   396s] seed 0 epoch 5 loss 0.3350
+[   409s] seed 0 epoch 6 loss 0.3105
+[   422s] seed 0 epoch 7 loss 0.2613
+[   435s] seed 0 epoch 8 loss 0.3414
+[   448s] seed 0 epoch 9 loss 0.3711
+[   461s] seed 0 epoch 10 loss 0.3871
+[   475s] seed 0 epoch 11 loss 0.2210
+[   485s] fold 2: {"n_val": 17956, "pos_val": 190, "AUC": 0.9987, "AP": 0.8454}
+C:\Users\<user>\anaconda3\Lib\site-packages\torch\optim\lr_scheduler.py:224: UserWarning: Detected call of `lr_schedul
+er.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimize
+r.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the lear
+ning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[   499s] seed 0 epoch 0 loss 0.5247
+[   512s] seed 0 epoch 1 loss 0.2429
+[   525s] seed 0 epoch 2 loss 0.4077
+[   538s] seed 0 epoch 3 loss 0.3587
+[   551s] seed 0 epoch 4 loss 0.2680
+[   564s] seed 0 epoch 5 loss 0.3480
+[   577s] seed 0 epoch 6 loss 0.2916
+[   590s] seed 0 epoch 7 loss 0.3155
+[   603s] seed 0 epoch 8 loss 0.2589
+[   616s] seed 0 epoch 9 loss 0.2688
+[   629s] seed 0 epoch 10 loss 0.3907
+[   642s] seed 0 epoch 11 loss 0.2838
+[   643s] fold 3: {"n_val": 1284, "pos_val": 31, "AUC": 0.9987, "AP": 0.9457}
+[   643s] OOF {"AUC": 0.846, "AP": 0.4569, "AP_G01": 1.0, "AP_G02": 0.9784, "AP_G03": 0.9927, "AP_G04": 0.0865}
+[   657s] seed 0 epoch 0 loss 0.4790
+[   670s] seed 0 epoch 1 loss 0.2961
+[   683s] seed 0 epoch 2 loss 0.4494
+[   696s] seed 0 epoch 3 loss 0.3458
+[   709s] seed 0 epoch 4 loss 0.2723
+[   722s] seed 0 epoch 5 loss 0.2857
+[   735s] seed 0 epoch 6 loss 0.2847
+[   748s] seed 0 epoch 7 loss 0.3952
+[   761s] seed 0 epoch 8 loss 0.3644
+[   774s] seed 0 epoch 9 loss 0.3344
+[   787s] seed 0 epoch 10 loss 0.3813
+[   800s] seed 0 epoch 11 loss 0.3238
+[   824s] seed 1 epoch 0 loss 0.6690
+[   837s] seed 1 epoch 1 loss 0.3220
+[   850s] seed 1 epoch 2 loss 0.4018
+[   863s] seed 1 epoch 3 loss 0.3308
+[   876s] seed 1 epoch 4 loss 0.3640
+[   889s] seed 1 epoch 5 loss 0.2673
+[   903s] seed 1 epoch 6 loss 0.3625
+[   916s] seed 1 epoch 7 loss 0.3135
+[   929s] seed 1 epoch 8 loss 0.2652
+[   942s] seed 1 epoch 9 loss 0.3233
+[   955s] seed 1 epoch 10 loss 0.3542
+[   968s] seed 1 epoch 11 loss 0.2336
+[   978s] {"n_comp": 26617, "comp_pos": 444, "n_ext": 29254, "z_comp_p1_p99": [-9.83, 2.15], "z_ext_p1_p99": [-5.66, 3.49], "folds": {"0": {"n_val": 4538, "pos_val": 216, "AUC": 0.698, "AP": 0.0704}, "1": {"n_val": 2839, "pos_val": 7, "AUC": 1.0, "AP": 1.0}, "2": {"n_val": 17956, "pos_val": 190, "AUC": 0.9987, "AP": 0.8454}, "3": {"n_val": 1284, "pos_val": 31, "AUC": 0.9987, "AP": 0.9457}}, "oof": {"AUC": 0.846, "AP": 0.4569, "AP_G01": 1.0, "AP_G02": 0.9784, "AP_G03": 0.9927, "AP_G04": 0.0865}, "test": {"finite": true, "std": 2.0938, "seed_corr": 0.9354, "spearman_vs_v18a_color": 0.4289, "top1230_overlap_with_v18a": 730}, "sanity_pass": false, "seconds": 978.1}

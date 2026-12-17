@@ -1,0 +1,85 @@
+﻿03:00:30 [Precompute] dup_pairs=107 (COLOR=12), touch_COLOR=25196, Train adjacent GT pairs=15
+03:00:30 
+=== Regime A (COLOR): Stream Diagnostics (SynVal AP + V11 10,269-poly Track + Rosetta Stone) ===
+03:00:30   v8_ctx135 : SynVal_AP=0.8147 | V11_trk=0.7783 agr=0.5460 | hot_a4=+0.408 ch0_p95=+0.438
+03:00:30   v6_clean  : SynVal_AP=0.7350 | V11_trk=0.7486 agr=0.5351 | hot_a4=+0.316 ch0_p95=+0.355
+03:00:30   v7_tarc   : SynVal_AP=0.9378 | V11_trk=0.7162 agr=0.4811 | hot_a4=+0.326 ch0_p95=+0.378
+03:00:30   v5_maxvit : SynVal_AP=0.2933 | V11_trk=0.7202 agr=0.5329 | hot_a4=+0.278 ch0_p95=+0.276
+03:00:30   v11_zoom  : SynVal_AP=0.6287 | V11_trk=0.6814 agr=0.4287 | hot_a4=+0.468 ch0_p95=+0.529
+03:00:30   v11_macnx : SynVal_AP=0.5555 | V11_trk=0.6030 agr=0.2938 | hot_a4=+0.436 ch0_p95=+0.472
+03:00:30   v11_mar34 : SynVal_AP=0.7631 | V11_trk=0.5936 agr=0.3132 | hot_a4=+0.450 ch0_p95=+0.441
+03:00:30   v11_ff2d  : SynVal_AP=0.4209 | V11_trk=0.7902 agr=0.4418 | hot_a4=+0.540 ch0_p95=+0.676
+03:00:30   [Legacy V8 Anchor]: SynVal_AP=0.8376 | V11_trk=0.7858 agr=0.5984
+03:00:34   [Selected V11 COLOR Blend] w(leg=0.65, zoom=0.19, ma_r34=0.05, ma_cnx=0.00, ff2d=0.10): SynVal_AP=0.8981 (anch=0.8376) | V11_trk=0.7997 agr=0.6032 | hot_a4=+0.481
+03:00:34   [Gated R8 Ring Rescue +0.10] SynVal=7/7 | Test_COL=270/303
+03:00:34   [Shadow Hard-Guard] SynVal GT hit=0 | SynVal neg damped=628 | Test COLOR damped=1632
+03:00:34   ENSEMBLE COLOR (w_trk=0.26): SynVal_AP=0.9268 | V11_trk=0.8795 Top1200_agr=0.6651
+03:00:34   --- V11 COLOR Calibration Operating Table ---
+03:00:35     t=0.305 | COL 1392->1376 (bld=-14) | V1=92% R8=89% V11_agr=0.661 | V8k=1056 NEW=320 DRP= 25 | SynVal=0.1906(R=0.82 P=0.11)
+03:00:35     t=0.310 | COL 1341->1326 (bld=-13) | V1=91% R8=89% V11_agr=0.655 | V8k=1049 NEW=277 DRP= 32 | SynVal=0.1975(R=0.82 P=0.11)
+03:00:35     t=0.315 | COL 1309->1295 (bld=-12) | V1=90% R8=88% V11_agr=0.653 | V8k=1044 NEW=251 DRP= 37 | SynVal=0.2046(R=0.82 P=0.12) <-- CHOSEN
+03:00:35     t=0.320 | COL 1277->1265 (bld=-10) | V1=90% R8=88% V11_agr=0.650 | V8k=1040 NEW=225 DRP= 41 | SynVal=0.2119(R=0.82 P=0.12)
+03:00:35     t=0.325 | COL 1236->1225 (bld=- 9) | V1=88% R8=88% V11_agr=0.651 | V8k=1033 NEW=192 DRP= 48 | SynVal=0.2176(R=0.82 P=0.13)
+03:00:35     t=0.340 | COL 1146->1137 (bld=- 7) | V1=84% R8=86% V11_agr=0.658 | V8k=1009 NEW=128 DRP= 72 | SynVal=0.2359(R=0.82 P=0.14)
+03:00:35     t=0.360 | COL 1037->1029 (bld=- 6) | V1=81% R8=83% V11_agr=0.658 | V8k= 958 NEW= 71 DRP=123 | SynVal=0.2648(R=0.82 P=0.16)
+03:00:35     t=0.380 | COL  922-> 915 (bld=- 5) | V1=75% R8=82% V11_agr=0.657 | V8k= 890 NEW= 25 DRP=191 | SynVal=0.2975(R=0.82 P=0.18)
+03:00:35     t=0.400 | COL  816-> 810 (bld=- 4) | V1=67% R8=79% V11_agr=0.635 | V8k= 797 NEW= 13 DRP=284 | SynVal=0.3316(R=0.81 P=0.21)
+03:00:35     t=0.420 | COL  719-> 714 (bld=- 4) | V1=59% R8=74% V11_agr=0.620 | V8k= 710 NEW=  4 DRP=371 | SynVal=0.3641(R=0.81 P=0.23)
+03:00:35     t=0.440 | COL  641-> 637 (bld=- 3) | V1=52% R8=68% V11_agr=0.619 | V8k= 637 NEW=  0 DRP=444 | SynVal=0.4028(R=0.81 P=0.27)
+03:00:35     t=0.460 | COL  549-> 545 (bld=- 3) | V1=46% R8=62% V11_agr=0.632 | V8k= 545 NEW=  0 DRP=536 | SynVal=0.4355(R=0.81 P=0.30)
+03:00:35 
+[MONO_WIDE Geometry Guard] Train GT lost=0, enabled=True, w_v11=0.15, AP=0.9323
+03:00:36   Regime B (MONO_WIDE): tw_mono=0.685 (train LOGO TIoU=0.7873)
+03:00:36   Close Holdout F0: score=0.8196, wc=0.15, alpha=0.08, tc=0.460
+03:00:36   Close Holdout F1: score=0.7861, wc=0.15, alpha=0.08, tc=0.460
+03:00:37   Close Holdout F3: score=0.7774, wc=0.15, alpha=0.08, tc=0.460
+03:00:37 
+==========================================================
+03:00:37 V11 GATE 1 - LOGO NESTED TIoU_hotspot : F1=0.74900 (R=0.6794, P=0.8345, 373/444)
+03:00:37 V11 GATE 1 - CONSENSUS TIoU_hotspot   : F1=0.74900 (R=0.6794, P=0.8345, 373/444)
+03:00:37   G01 (GT=  7): Nested F1=0.8051 ( 10)
+03:00:37   G02 (GT=190): Nested F1=0.7893 (181)
+03:00:37   G03 (GT= 31): Nested F1=0.8885 ( 27)
+03:00:37   G04 (GT=216): Nested F1=0.7349 (130)
+03:00:37   G05 (Neg   ): Nested FP=  0
+03:00:37   G06 (Neg   ): Nested FP=  0
+03:00:37   G07 (Neg   ): Nested FP=  1
+03:00:37   G08 (Neg   ): Nested FP=  0
+03:00:37   G09 (Neg   ): Nested FP=  0
+03:00:37   G10 (Neg   ): Nested FP=  3
+03:00:37   G11 (Neg   ): Nested FP= 20
+03:00:37   G12 (Neg   ): Nested FP=  1
+03:00:37   TOTAL Neg-group FP (G05..G12) = 25
+03:00:37 [Post-Cleanup] COLOR bleed_sup=12, COLOR dup_sup=2, MONO dup_sup=0
+03:00:37 
+=== V11 GATE 2: PUBLIC LB ROSETTA-STONE DIAGNOSTICS ===
+03:00:37   V8  ALL               : n=1200 (COL=1081, MONO=119) | hot_a4= 4.68% ch0_p95=3.70 T_max=263.5 sp_int=57.0 rmax=92.3 ring=20.7%
+03:00:37   V10 ALL               : n=1393 (COL=1275, MONO=118) | hot_a4= 4.46% ch0_p95=3.61 T_max=264.6 sp_int=56.2 rmax=91.8 ring=19.1%
+03:00:37   V11 ALL               : n=1412 (COL=1295, MONO=117) | hot_a4= 4.55% ch0_p95=3.71 T_max=266.0 sp_int=53.1 rmax=92.5 ring=20.3%
+03:00:37   V11 \ V8 (ADDED)      : n= 253 (COL= 251, MONO=  2) | hot_a4= 3.51% ch0_p95=3.51 T_max=273.2 sp_int=35.1 rmax=88.5 ring=15.0%
+03:00:37   V8 \ V11 (DROPPED)    : n=  41 (COL=  37, MONO=  4) | hot_a4= 1.87% ch0_p95=2.11 T_max=234.6 sp_int=57.2 rmax=65.1 ring= 0.0%
+03:00:37   V11 \ V10 (ADD vs V10): n= 166 (COL= 164, MONO=  2) | hot_a4= 3.70% ch0_p95=3.39 T_max=271.4 sp_int=39.5 rmax=89.9 ring=12.0%
+03:00:37   V10 \ V11 (DRP vs V10): n= 147 (COL= 144, MONO=  3) | hot_a4= 2.69% ch0_p95=2.45 T_max=258.6 sp_int=67.0 rmax=83.2 ring= 0.0%
+03:00:39 IR Root-Cause OOF Acc (444 pos): Tabular=0.9414 | 0.65Tab+0.35CNN=0.9324
+03:00:39 IR Cause min-coverage: assigned hotspot_module at idx 20533 (n=4, eo_crack=False)
+03:00:39 IR Cause min-coverage: assigned hotspot_module at idx 22694 (n=4, eo_crack=False)
+03:00:39 IR Cause min-coverage: assigned hotspot_module at idx 5419 (n=11, eo_crack=False)
+03:00:39 IR Cause min-coverage: assigned hotspot_module at idx 10385 (n=11, eo_crack=False)
+03:00:39 IR Cause min-coverage: assigned hotspot_cell at idx 13403 (n=8, eo_crack=False)
+03:00:39 IR Cause min-coverage: assigned hotspot_cell at idx 17212 (n=6, eo_crack=False)
+03:00:39 IR Cause min-coverage: assigned hotspot_cell at idx 6881 (n=6, eo_crack=False)
+03:00:39 IR Cause min-coverage: assigned hotspot_cell at idx 26281 (n=8, eo_crack=False)
+03:00:39 IR Cause min-coverage: assigned hotspot_cell at idx 4827 (n=8, eo_crack=False)
+03:00:39 IR Cause min-coverage: assigned hotspot_cell at idx 13399 (n=8, eo_crack=False)
+03:00:50 
+FULL 2,092-FRAME OFFICIAL OOF (V11 IR + V3 EO): F1_TIoU=0.82840 | ProjScore=0.87988 | CauseCov=1.00 | panel=0.85881 crack=0.87738 hotspot=0.74900
+03:00:50 
+--- V11 Test Hotspot Distribution by Regime ---
+03:00:50   COLOR       : 1295 hotspots in 200 frames (V8=1081, V10=1275)
+03:00:50   MONO_CLOSE  :   28 hotspots in  23 frames (V8=  30, V10=  30)
+03:00:50   MONO_MED    :   20 hotspots in  16 frames (V8=  20, V10=  20)
+03:00:50   MONO_MH     :   33 hotspots in  33 frames (V8=  33, V10=  33)
+03:00:50   MONO_WIDE   :   36 hotspots in  23 frames (V8=  36, V10=  35)
+03:01:03 
+[Step D DONE in 41.1s] Export=summit_v11_wctx_ff2d_20261128_030050_v11.json (26.86 MiB) | official_ok=True | SHA256=e61a025095ac774b... | report=summit_v11_wctx_ff2d_20261128_030050_v11_validation.json
+03:01:03   Visual Audits: D:\太陽能板分支B\Reproduce_V13c\產出\gemini\audit_scratch\v11_audit_added_vs_V8.jpg | D:\太陽能板分支B\Reproduce_V13c\產出\gemini\audit_scratch\v11_audit_dropped_vs_V8.jpg | D:\太陽能板分支B\Reproduce_V13c\產出\gemini\audit_scratch\v11_audit_fullframe_compare.jpg

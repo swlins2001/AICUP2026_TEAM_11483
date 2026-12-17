@@ -1,0 +1,107 @@
+﻿python.exe : <專案根目錄>\05_GitHub提交_V15c\程式\Gemini\v15_hotspot\v15_fuse_audit_export.py:217: DeprecationWa
+rning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains
+ private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In p
+ractice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, u
+se the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute
+, use numpy._core.numeric._frombuffer.
+At line:1 char:925
++ ... ub提交_V15c"; & "C:\Users\<user>\anaconda3\python.exe" "程式\Gemini\v15_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\太陽能板分支B\AICU...ic._frombuffer.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  with (ART13 / "v13_peer_feats.pkl").open("rb") as f: peer13 = pickle.load(f)
+<專案根目錄>\05_GitHub提交_V15c\程式\Gemini\v15_hotspot\v15_fuse_audit_export.py:220: DeprecationWarning: numpy.
+core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumP
+y internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most
+ real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public
+ NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._
+core.numeric._frombuffer.
+  with (ART15 / "v15_clean_r2_preds.pkl").open("rb") as f: st2_v15 = pickle.load(f)
+00:54:17 [Precompute] dup_pairs=107 (COLOR=12), touch_COLOR=25196, Train adj GT pairs=15
+00:54:17 
+=== Regime A (COLOR): Using 4 clean V15 Round-2 models = ['ctx_cnx', 'ctx_swin', 'tarc_cnx', 'v8ctx_cnx'] ===
+00:54:17   + ctx_cnx   : norm_w=0.3500
+00:54:17   + ctx_swin  : norm_w=0.2500
+00:54:17   + tarc_cnx  : norm_w=0.2000
+00:54:17   + v8ctx_cnx : norm_w=0.2000
+00:54:17   R8 rescue=30/303 | tiny_bg=50 | cold_shadow=1627
+00:54:17   --- V15 COLOR Operating Table ---
+00:54:23     t=0.380 | COL=1539 (prn=- 3 res=+ 6 bld=-15) | V1=341/353 V4=235/243 R8=281/338 trk12=0.9415 | co50=31.4% ovV13=79.5% (+315/-  2)
+00:54:23     t=0.420 | COL=1512 (prn=- 3 res=+ 7 bld=-14) | V1=341/353 V4=235/243 R8=279/338 trk12=0.9362 | co50=31.1% ovV13=81.0% (+288/-  2)
+00:54:23     t=0.460 | COL=1484 (prn=- 2 res=+ 5 bld=-14) | V1=337/353 V4=232/243 R8=277/338 trk12=0.9290 | co50=30.9% ovV13=82.3% (+262/-  4)
+00:54:23     t=0.500 | COL=1440 (prn=- 2 res=+ 4 bld=-12) | V1=337/353 V4=231/243 R8=275/338 trk12=0.9270 | co50=30.5% ovV13=84.4% (+224/- 10)
+00:54:23     t=0.540 | COL=1412 (prn=- 1 res=+ 7 bld=-10) | V1=337/353 V4=231/243 R8=272/338 trk12=0.9244 | co50=30.5% ovV13=85.7% (+202/- 16)
+00:54:23     t=0.580 | COL=1384 (prn=- 1 res=+ 6 bld=-10) | V1=337/353 V4=231/243 R8=270/338 trk12=0.9141 | co50=30.2% ovV13=87.2% (+177/- 19)
+00:54:23     t=0.620 | COL=1344 (prn=- 0 res=+ 7 bld=- 9) | V1=337/353 V4=231/243 R8=265/338 trk12=0.9070 | co50=30.1% ovV13=89.0% (+148/- 30)
+00:54:23     t=0.660 | COL=1295 (prn=- 1 res=+ 4 bld=- 9) | V1=336/353 V4=230/243 R8=262/338 trk12=0.9006 | co50=29.7% ovV13=91.1% (+115/- 46)
+00:54:23     t=0.690 | COL=1257 (prn=- 0 res=+ 6 bld=- 9) | V1=335/353 V4=230/243 R8=260/338 trk12=0.9002 | co50=29.7% ovV13=92.6% (+ 93/- 62)
+00:54:23     t=0.695 | COL=1250 (prn=- 0 res=+ 5 bld=- 8) | V1=334/353 V4=230/243 R8=259/338 trk12=0.8983 | co50=29.8% ovV13=93.0% (+ 88/- 64)
+00:54:23     t=0.700 | COL=1241 (prn=- 1 res=+ 5 bld=- 8) | V1=334/353 V4=230/243 R8=258/338 trk12=0.9046 | co50=29.6% ovV13=93.2% (+ 84/- 69) <-- CHOSEN
+00:54:23     t=0.705 | COL=1236 (prn=- 1 res=+ 5 bld=- 8) | V1=333/353 V4=230/243 R8=258/338 trk12=0.8993 | co50=29.6% ovV13=93.6% (+ 79/- 69)
+00:54:23     t=0.710 | COL=1231 (prn=- 1 res=+ 4 bld=- 8) | V1=333/353 V4=230/243 R8=258/338 trk12=0.8995 | co50=29.6% ovV13=93.9% (+ 75/- 70)
+00:54:24 
+[MONO_WIDE] tw_mono=0.685 (train LOGO TIoU=0.7873) | test MONO_WIDE hotspots=118
+00:54:53 
+==========================================================
+00:54:53 V15 GATE 1 (b9_refine + seg_snap OOF) - LOGO NESTED TIoU_hotspot : F1=0.76599 (R=0.7017, P=0.8432, 373/444)
+00:54:53 V15 GATE 1 (b9_refine + seg_snap OOF) - CONSENSUS   TIoU_hotspot : F1=0.76599 (R=0.7017, P=0.8432, 373/444)
+00:54:53   G01 (GT=  7): Nested F1=0.8051 ( 10)
+00:54:53   G02 (GT=190): Nested F1=0.8259 (181)
+00:54:53   G03 (GT= 31): Nested F1=0.8885 ( 27)
+00:54:53   G04 (GT=216): Nested F1=0.7349 (130)
+00:54:53   G05 (Neg   ): Nested FP=  0
+00:54:53   G06 (Neg   ): Nested FP=  0
+00:54:53   G07 (Neg   ): Nested FP=  1
+00:54:53   G08 (Neg   ): Nested FP=  0
+00:54:53   G09 (Neg   ): Nested FP=  0
+00:54:53   G10 (Neg   ): Nested FP=  3
+00:54:53   G11 (Neg   ): Nested FP= 20
+00:54:53   G12 (Neg   ): Nested FP=  1
+00:54:53   TOTAL Neg-group FP (G05..G12) = 25
+00:54:53 [Post-Cleanup] COLOR=1241 | MONO=117 (dup_sup=0)
+00:54:53 
+=== V15 GATE 2: FULL MODEL & FEATURE PROFILE (V15 vs V13 / V14 / V11) ===
+00:54:53   V11 ALL (COL)         : n=1295 | s11=0.461 clRGB=0.787 clTrc=0.827 r2=0.874 | g=185.8 ch0=3.74 Tmax=270.3 hot=4.42% | nd=+67.7 cl50=30.2%
+00:54:53   V13 ALL (COL)         : n=1226 | s11=0.460 clRGB=0.870 clTrc=0.903 r2=0.948 | g=181.6 ch0=3.70 Tmax=269.1 hot=4.51% | nd=+72.6 cl50=27.1%
+00:54:53   V15 ALL (COL)         : n=1241 | s11=0.453 clRGB=0.875 clTrc=0.905 r2=0.964 | g=179.8 ch0=3.69 Tmax=268.8 hot=4.49% | nd=+70.7 cl50=29.6%
+00:54:53   V15 \ V13 (ADDED)     : n=  84 | s11=0.298 clRGB=0.629 clTrc=0.726 r2=0.933 | g=183.3 ch0=3.14 Tmax=266.2 hot=3.41% | nd=+26.8 cl50=65.5%
+00:54:53   V13 \ V15 (DROPPED)   : n=  69 | s11=0.377 clRGB=0.491 clTrc=0.642 r2=0.643 | g=216.4 ch0=3.24 Tmax=271.7 hot=3.46% | nd=+51.6 cl50=29.0%
+00:54:53   V15 \ V11 (ADD v11)   : n= 168 | s11=0.282 clRGB=0.749 clTrc=0.828 r2=0.941 | g=171.6 ch0=2.70 Tmax=262.8 hot=3.19% | nd=+60.6 cl50=33.9%
+00:54:53   V11 \ V15 (DRP v11)   : n= 222 | s11=0.365 clRGB=0.269 clTrc=0.391 r2=0.423 | g=208.6 ch0=3.25 Tmax=272.8 hot=3.06% | nd=+45.3 cl50=36.5%
+00:54:53   V15 COLOR g_bins = [9.2, 8.2, 4.4, 6.2, 7.8, 9.7]
+00:54:56 IR Root-Cause OOF Acc (444 pos): Tabular=0.9414 | 0.65Tab+0.35CNN=0.9324
+00:54:56 IR Cause min-coverage: assigned hotspot_module at idx 20533 (n=4, eo_crack=False)
+00:54:56 IR Cause min-coverage: assigned hotspot_module at idx 22694 (n=4, eo_crack=False)
+00:54:56 IR Cause min-coverage: assigned hotspot_module at idx 5419 (n=11, eo_crack=False)
+00:54:56 IR Cause min-coverage: assigned hotspot_module at idx 10385 (n=11, eo_crack=False)
+00:54:56 IR Cause min-coverage: assigned hotspot_cell at idx 13403 (n=8, eo_crack=False)
+00:54:56 IR Cause min-coverage: assigned hotspot_cell at idx 17212 (n=6, eo_crack=False)
+00:54:56 IR Cause min-coverage: assigned hotspot_cell at idx 6881 (n=6, eo_crack=False)
+00:54:56 IR Cause min-coverage: assigned hotspot_cell at idx 26281 (n=8, eo_crack=False)
+00:54:56 IR Cause min-coverage: assigned hotspot_cell at idx 4827 (n=8, eo_crack=False)
+00:54:56 IR Cause min-coverage: assigned hotspot_cell at idx 13399 (n=8, eo_crack=False)
+00:54:56 
+--- V15 Test Hotspot Distribution by Regime ---
+00:54:56   COLOR       : 1241 hotspots in 200 frames (V11=1295, V13=1226)
+00:54:56   MONO_CLOSE  :   28 hotspots in  23 frames (V11=  28, V13=  28)
+00:54:56   MONO_MED    :   20 hotspots in  16 frames (V11=  20, V13=  20)
+00:54:56   MONO_MH     :   33 hotspots in  33 frames (V11=  33, V13=  33)
+00:54:56   MONO_WIDE   :   36 hotspots in  23 frames (V11=  36, V13=  36)
+<專案根目錄>\05_GitHub提交_V15c\程式\Gemini\v15_hotspot\v15_fuse_audit_export.py:779: FutureWarning: You are usi
+ng `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly.
+ It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://git
+hub.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default valu
+e for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arb
+itrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user 
+via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where y
+ou don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experiment
+al feature.
+  net.load_state_dict(torch.load(CLAUDE_ART_B / f"seg_IR_fold{f_id}.pt", map_location="cuda"))
+00:58:28 
+[EO Integration] solar_panel=36144, cracks=48/48 verified identical.
+00:58:28 [IR Geometry Upgrade] corners_applied_col=7 | {'mono_seg_frames': 429, 'b9_mono_frames': 112, 'b9_mono_changed_polys': 6524, 'dropped_on_hotspot': 82, 'mono_hs_snapped': 7}
+00:58:39 
+[V15 Step 2 DONE in 272.3s] Export=summit_v15_cleanr2_20261129_005828_v15.json (7.43 MiB) | official_ok=True | SHA256=85a9c42b3e187c4992977d659ac55dafda5d4e208dd19e8b84ad6e1f2e337041 | report=summit_v15_cleanr2_20261129_005828_v15_validation.json
+00:58:39   Counts: {'solar_panel': 61852, 'crack': 48, 'hotspot': 1358} | RootCauses: {'crack_surface': 45, 'crack_deep': 3, 'hotspot_internal': 1295, 'hotspot_string': 51, 'hotspot_module': 6, 'hotspot_cell': 6}
+00:58:39   Audits: <專案根目錄>\05_GitHub提交_V15c\產出\gemini\audit_scratch\v15_audit_random36_color.jpg | <專案根目錄>\05_GitHub提交_V15c\產出\gemini\audit_scratch\v15_audit_added_vs_v13.jpg | <專案根目錄>\05_GitHub提交_V15c\產出\gemini\audit_scratch\v15_audit_dropped_from_v13.jpg | <專案根目錄>\05_GitHub提交_V15c\產出\gemini\audit_scratch\v15_audit_fullframes.jpg

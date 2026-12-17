@@ -1,0 +1,11 @@
+{
+ "name": "pvf10",
+ "source": "https://github.com/wangbobby1026/PVF-Dataset (Wang et al., Applied Energy 376 (2024) 124187)",
+ "license": "non-commercial research only (see repo LICENSE.md); user decided to use it (2026-11-30)",
+ "bytes": 165094105,
+ "md5": "51d1b96069ba4077f6ac4fa2d49d1f04",
+ "sha256": "5bbedd95fd99b98198fcea84017c9243af8d4e8aeef307a3bd77200919195189",
+ "extracted_files": 16737,
+ "n_skipped": 0,
+ "skipped": []
+}

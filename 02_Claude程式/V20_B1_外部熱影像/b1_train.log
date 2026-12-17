@@ -1,0 +1,24 @@
+﻿python.exe : D:\�Ӷ���O����B\AICUP2026_��z\02_Claude�{��\V20_B1_�~�����v��\b1_train.py:113: FutureWarning: `torch.cuda.a
+mp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+At line:1 char:453
++ ... ONUTF8="1"; & C:\Users\<user>\anaconda3\python.exe -I -u b1_train.py ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\�Ӷ���O����B\...s...)` instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  scaler = torch.cuda.amp.GradScaler()
+C:\Users\<user>\anaconda3\Lib\site-packages\torch\optim\lr_scheduler.py:224: UserWarning: Detected call of `lr_schedul
+er.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimize
+r.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the lear
+ning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+seed 0 ep 5/15 loss 1.3892 holdout acc 0.7903 (32s)
+seed 0 ep 10/15 loss 1.1237 holdout acc 0.8257 (62s)
+seed 0 ep 15/15 loss 1.0166 holdout acc 0.8343 (93s)
+seed 1 ep 5/15 loss 1.3947 holdout acc 0.7810 (141s)
+seed 1 ep 10/15 loss 1.1255 holdout acc 0.8200 (171s)
+seed 1 ep 15/15 loss 1.0102 holdout acc 0.8287 (202s)
+seed 2 ep 5/15 loss 1.3864 holdout acc 0.7620 (250s)
+seed 2 ep 10/15 loss 1.1230 holdout acc 0.8177 (281s)
+seed 2 ep 15/15 loss 1.0067 holdout acc 0.8323 (312s)
+{"0": {"holdout_acc": 0.8343, "anomaly_vs_normal_acc": 0.9377}, "1": {"holdout_acc": 0.8287, "anomaly_vs_normal_acc": 0.9373}, "2": {"holdout_acc": 0.8323, "anomaly_vs_normal_acc": 0.9427}}

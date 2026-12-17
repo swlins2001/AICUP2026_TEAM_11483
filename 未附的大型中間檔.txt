@@ -1,0 +1,22 @@
+# 沒有放進程式碼包的中間檔（共 17 個、9.65 GB）：最終推論不需要；重新訓練時由右欄程式重新產生
+# 大小(MB)  路徑  ->  產生它的程式
+    840.3  02_Claude程式\B05-B29_BranchB_開發版\artifacts_b\ctx_crops_color.npy  ->  b16_ctx_crops.py（寫到 Claude_branch_b\artifacts_b\；V18 學生讀 02_Claude程式\B05-B29_BranchB_開發版\artifacts_b\，需複製一份）
+   1551.4  02_Claude程式\B05-B29_BranchB_開發版\artifacts_b\seg_EO_oof.npy  ->  b17_seg_train.py EO
+   1364.6  02_Claude程式\V18_熱斑集成\artifacts_v18\proxy_ctx.npy  ->  v18_proxy_build.py
+    779.8  02_Claude程式\V18_熱斑集成\artifacts_v18\proxy_tarc.npy  ->  v18_proxy_build.py
+     75.6  02_Claude程式\V23_外部資料訓練\out\color23.npz  ->  b23c_prepare.py
+     20.9  02_Claude程式\V23_外部資料訓練\out\ext23.npz  ->  b23_prepare.py（需先 ext_download.py 下載 sUAS、PVF-10）
+     74.9  05_GitHub提交_V15c\程式\ChatGPT\artifacts_v2.0.0\index_v2.json  ->  solar_v2.py segment（ChatGPT v2 資料索引）
+    151.3  05_GitHub提交_V15c\程式\Gemini\artifacts_v11\synval_t_rep_512x640.npy  ->  v11_build_fullframe_data.py
+    435.0  05_GitHub提交_V15c\程式\Gemini\artifacts_v11\te_t_rep_512x640.npy  ->  v11_build_fullframe_data.py
+    461.4  05_GitHub提交_V15c\程式\Gemini\artifacts_v12\v12_c6_synval.npy  ->  v12_build_colordom_data.py
+    156.3  05_GitHub提交_V15c\程式\Gemini\artifacts_v1\features_EO_v1.pkl  ->  gemini_features.py（gemini_run.py 的 Step 3）
+    522.0  05_GitHub提交_V15c\程式\Gemini\artifacts_v1\test_seg_probability_v1.npy  ->  gemini_geometry.py（gemini_run.py 的 Step 2）
+    480.2  05_GitHub提交_V15c\程式\Gemini\artifacts_v6\v6_col_rpure_tensors.npy  ->  v6_build_rpure.py
+    562.9  05_GitHub提交_V15c\程式\Gemini\artifacts_v6\v6_ironbow_clean_val_tensors.npy  ->  v6_build_rpure.py
+    480.2  05_GitHub提交_V15c\程式\Gemini\artifacts_v7\v7_col_tarc_tensors.npy  ->  v7_build_tarc.py
+    562.9  05_GitHub提交_V15c\程式\Gemini\artifacts_v7\v7_ironbow_val_tensors.npy  ->  v7_build_tarc.py
+   1364.6  05_GitHub提交_V15c\程式\Gemini\artifacts_v8\v8_ctx135_tr.npy  ->  v8_build_ctx135.py
+
+# 最終推論需要、但因含測試影像像素而不附的檔案：run_inference.ps1 第 1 步自動重建
+   1370.6  05_GitHub提交_V15c\程式\Gemini\artifacts_v8\v8_ctx135_te.npy  ->  重建測試切圖\rebuild_v8_ctx135_te.py（只重建測試部分；完整版為 v8_build_ctx135.py）

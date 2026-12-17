@@ -1,0 +1,30 @@
+﻿00:45:54   [v15_r2_ctx_cnx22  F0] arch=convnext_tiny size=(224, 160) pos=697 neg=11038 steps=590 loss=0.1587 (163.6s)
+02:50:30   [v15_r2_ctx_cnx22  F1] arch=convnext_tiny size=(224, 160) pos=728 neg=10972 steps=610 loss=0.1596 (7639.7s)
+02:51:39   [v15_r2_ctx_cnx22  F2] arch=convnext_tiny size=(224, 160) pos=732 neg=10793 steps=620 loss=0.1594 (7708.3s)
+02:52:25   [v15_r2_ctx_cnx22  F3] arch=convnext_tiny size=(224, 160) pos=726 neg=10838 steps=610 loss=0.1606 (7753.9s)
+ctx_cnx22: mean score on pseudo-pos 0.971, pseudo-neg 0.027
+02:53:32   [v15_r2_ctx_swin22 F0] arch=swin_tiny_patch4_window7_224 size=(224, 224) pos=697 neg=11038 steps=590 loss=0.1681 (61.5s)
+02:54:46   [v15_r2_ctx_swin22 F1] arch=swin_tiny_patch4_window7_224 size=(224, 224) pos=728 neg=10972 steps=610 loss=0.1668 (135.0s)
+02:56:00   [v15_r2_ctx_swin22 F2] arch=swin_tiny_patch4_window7_224 size=(224, 224) pos=732 neg=10793 steps=620 loss=0.1702 (209.8s)
+02:57:15   [v15_r2_ctx_swin22 F3] arch=swin_tiny_patch4_window7_224 size=(224, 224) pos=726 neg=10838 steps=610 loss=0.1679 (284.0s)
+ctx_swin22: mean score on pseudo-pos 0.974, pseudo-neg 0.026
+03:00:04   [v15_r2_ctx_eb0    F0] arch=efficientnet_b0 size=(224, 160) pos=697 neg=11038 steps=590 loss=0.4240 (158.9s)
+03:02:50   [v15_r2_ctx_eb0    F1] arch=efficientnet_b0 size=(224, 160) pos=728 neg=10972 steps=610 loss=0.4248 (324.7s)
+03:05:39   [v15_r2_ctx_eb0    F2] arch=efficientnet_b0 size=(224, 160) pos=732 neg=10793 steps=620 loss=0.3905 (493.5s)
+03:08:25   [v15_r2_ctx_eb0    F3] arch=efficientnet_b0 size=(224, 160) pos=726 neg=10838 steps=610 loss=0.4331 (659.9s)
+ctx_eb0: mean score on pseudo-pos 0.976, pseudo-neg 0.021
+03:08:48   [v15_r2_tarc_cnx22 F0] arch=convnext_tiny size=(192, 120) pos=697 neg=11038 steps=352 loss=0.1679 (20.6s)
+03:09:12   [v15_r2_tarc_cnx22 F1] arch=convnext_tiny size=(192, 120) pos=728 neg=10972 steps=368 loss=0.1632 (45.0s)
+03:09:37   [v15_r2_tarc_cnx22 F2] arch=convnext_tiny size=(192, 120) pos=732 neg=10793 steps=368 loss=0.1636 (69.3s)
+03:10:01   [v15_r2_tarc_cnx22 F3] arch=convnext_tiny size=(192, 120) pos=726 neg=10838 steps=368 loss=0.1607 (93.6s)
+tarc_cnx22: mean score on pseudo-pos 0.968, pseudo-neg 0.028
+03:11:25   [v15_r2_tarc_eb0   F0] arch=efficientnet_b0 size=(192, 120) pos=697 neg=11038 steps=352 loss=0.5017 (80.3s)
+03:12:50   [v15_r2_tarc_eb0   F1] arch=efficientnet_b0 size=(192, 120) pos=728 neg=10972 steps=368 loss=0.4504 (165.7s)
+03:14:16   [v15_r2_tarc_eb0   F2] arch=efficientnet_b0 size=(192, 120) pos=732 neg=10793 steps=368 loss=0.4563 (251.1s)
+03:15:41   [v15_r2_tarc_eb0   F3] arch=efficientnet_b0 size=(192, 120) pos=726 neg=10838 steps=368 loss=0.4554 (336.5s)
+tarc_eb0: mean score on pseudo-pos 0.980, pseudo-neg 0.017
+03:17:20   [v15_r2_ctx_mnv3   F0] arch=mobilenetv3_large_100 size=(224, 160) pos=697 neg=11038 steps=590 loss=0.4308 (96.9s)
+03:19:01   [v15_r2_ctx_mnv3   F1] arch=mobilenetv3_large_100 size=(224, 160) pos=728 neg=10972 steps=610 loss=0.4210 (198.3s)
+03:20:44   [v15_r2_ctx_mnv3   F2] arch=mobilenetv3_large_100 size=(224, 160) pos=732 neg=10793 steps=620 loss=0.3991 (301.3s)
+03:22:26   [v15_r2_ctx_mnv3   F3] arch=mobilenetv3_large_100 size=(224, 160) pos=726 neg=10838 steps=610 loss=0.4235 (402.9s)
+ctx_mnv3: mean score on pseudo-pos 0.979, pseudo-neg 0.018

@@ -1,0 +1,9 @@
+﻿00:38:43 test COLOR T_arc median 175.8 IQR 61.0 | train grey scale factor 1.387
+00:38:43 0/1046 train/IR/image/train_0001.jpg
+00:39:13 150/1046 train/IR/image/train_0151.jpg
+00:39:39 300/1046 train/IR/image/train_0301.jpg
+00:39:58 450/1046 train/IR/image/train_0451.jpg
+00:40:18 600/1046 train/IR/image/train_0601.jpg
+00:40:40 750/1046 train/IR/image/train_0751.jpg
+00:41:07 900/1046 train/IR/image/train_0901.jpg
+00:41:35 done: 26617 train modules, 444 hotspots

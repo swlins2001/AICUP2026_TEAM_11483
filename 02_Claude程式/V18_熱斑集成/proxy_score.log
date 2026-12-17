@@ -1,0 +1,25 @@
+﻿scored ctx_cnx
+scored ctx_swin
+scored tarc_cnx
+scored ctx_cnx22
+scored ctx_swin22
+scored ctx_eb0
+scored tarc_cnx22
+scored tarc_eb0
+scored ctx_mnv3
+proxy: 26617 train modules, 444 hotspots G01=7 G02=190 G03=31 G04=216
+member                          AP_ALL     AUC     G01     G02     G03     G04
+ctx_cnx                         0.7661  0.9747  0.5950  0.9997  0.1597  0.8216
+ctx_swin                        0.7570  0.9926  0.4353  0.9996  0.3036  0.7887
+tarc_cnx                        0.4441  0.9369  0.0607  0.9215  0.6727  0.5928
+ctx_cnx22                       0.7515  0.9923  0.4647  0.9995  0.3470  0.7714
+ctx_swin22                      0.7812  0.9946  0.4237  0.9993  0.5431  0.7732
+ctx_eb0                         0.7923  0.9905  0.2188  0.9982  0.4168  0.9859
+tarc_cnx22                      0.5481  0.9326  0.2036  0.9775  0.7513  0.5923
+tarc_eb0                        0.3960  0.8077  0.0422  0.8823  0.6780  0.5308
+ctx_mnv3                        0.7622  0.9876  0.1668  0.9963  0.2048  0.9766
+== OLD blend                    0.7972  0.9913  0.7968  0.9998  0.3838  0.7730
+== NEW mean (new only)          0.8048  0.9882  0.9094  0.9994  0.4376  0.8188
+== NEW = 0.5 OLD + 0.5 new      0.8058  0.9896  0.9478  0.9998  0.4017  0.7844
+== equal mean (all)             0.8030  0.9893  0.9617  0.9997  0.4333  0.7864
+GATE A: AP_ALL 0.7972 -> 0.8058 (+0.0086), worst group G02 -0.0000 -> PASS

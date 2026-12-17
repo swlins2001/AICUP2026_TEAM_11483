@@ -1,0 +1,19 @@
+{
+ "url": "https://github.com/RaptorMaps/InfraredSolarModules/raw/refs/heads/master/2020-02-14_InfraredSolarModules.zip",
+ "zip": "2020-02-14_InfraredSolarModules.zip",
+ "bytes": 15495990,
+ "sha256": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+ "license": "MIT License, Copyright (c) 2020 Raptor Maps, Inc. (https://raw.githubusercontent.com/RaptorMaps/InfraredSolarModules/master/LICENSE)",
+ "extracted_files": 20001,
+ "skipped": [
+  [
+   "suffix",
+   "InfraredSolarModules/.DS_Store"
+  ],
+  [
+   "suffix",
+   "__MACOSX/InfraredSolarModules/._.DS_Store"
+  ]
+ ],
+ "n_skipped": 2
+}

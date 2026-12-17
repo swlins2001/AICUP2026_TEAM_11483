@@ -1,0 +1,12 @@
+{
+ "name": "suas",
+ "source": "https://zenodo.org/records/20860870 (DOI 10.5281/zenodo.20860870)",
+ "license": "CC BY 4.0",
+ "bytes": 3980731,
+ "md5": "9f8a4dc88a5e1474cdd30697079286bf",
+ "sha256": "2fa3ed0f5be5fe9200334a4f697c55fe5c15aa74b0f4f767f69634d785b73488",
+ "md5_ok": true,
+ "extracted_files": 3675,
+ "n_skipped": 0,
+ "skipped": []
+}
